@@ -1,0 +1,117 @@
+/* corpo da pagina: A parte maior* / * corpo da página */
+body {
+  background-color: #9d859d;
+  font-family: Arial, sans-serif;
+}
+
+/* caixa do formulário */
+.container {
+  max-width: 400px;
+  margin: 3px auto;
+  display: flex;
+}
+
+/* caixa do formulário  de forma separda */
+
+body {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  gap: row-gap 10px;
+}
+
+
+
+/* formulário  a caixa maior, onde fica a escrita */
+form {
+  background: lab(97.93% 0.01 -0.01);
+  padding: 20px;
+  border-radius: 0px;
+} 
+/* campos */
+.campo {
+  margin-bottom: 12px;
+}
+
+/* inputs  nome, sobrenome, telefone, cpf */
+input {
+  width: 91%;
+  padding: 11px;
+  border: 2px solid #881AC8;
+  border-radius: 5px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+ 
+/* botão AVANÇAR  */
+input[type="button"] {
+  background: #8324b9;
+  color: #f1e3e3;
+  border-radius: 600px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  width: 370px;
+
+}
+
+/* texto do login ( Ja possui conta? )  */
+.login-text {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #881AC8;
+}
+ /*  Do icone de cada pagina, vai centralizar o o icone e vai em 20px vai permitir ter o espaço entrre o icone e o tirulo */
+.topo-form {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/*  o icone do topo: seguindo a ordem que está abaixo: O 1 aumenta o tamanho do icone, o 2 define a cor do icone, o 3 vai dar espaçamento entre o icone e o texto e o 4 vai permitir que fça ocupar uma linha que ficará acima do texto " gereencie". */
+.topo-form i {
+  font-size: 4px;
+  color: #881AC8;
+  margin-bottom: 10px;
+  display: flexbox;
+  justify-content: center;
+}
+
+/* messsagem de sucesso no final da pagina*/
+.form-sucesso {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centra horizontalmente */
+    justify-content: center; /* centra verticalmente */
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #a5ca4e;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 400px;
+    margin: 1px auto; /* centraliza na página */
+}
+
+.topo-form i {
+    font-size: 50px;       /* tamanho do ícone */
+    color: #5d28a7;        /* cor do ícone */
+    margin-bottom: 10px;   /* espaço entre ícone e texto */
+    
+    display: block;        /* transforma em bloco */
+    width: 100px;          /* largura fixa do ícone */
+    text-align: center;    /* centraliza o ícone dentro da largura */
+}
+
+
+/* Título da mensagem de sucesso */
+.mensagem-sucesso h2 {
+    font-size: 25px;       /* tamanho da fonte do título */
+    color: #333;           /* cor do texto do título */
+    margin-bottom: 20px;   /* espaço abaixo do título */
+}
+
+/* Texto adicional da mensagem de sucesso */
+.mensagem-sucesso .login-text {
+    font-size: 14px;       /* tamanho da fonte do texto adicional */
+    color: #555;           /* cor do texto adicional */
+}
+
